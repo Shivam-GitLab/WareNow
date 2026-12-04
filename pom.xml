@@ -25,6 +25,7 @@
         <module>common-events</module>
         <module>common-security</module>
         <module>config-service</module>
+        <module>api-gateway</module>
     </modules>
 
 
