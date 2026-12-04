@@ -29,6 +29,7 @@
         <module>master-service</module>
         <module>inbound-service</module>
         <module>inventory-service</module>
+        <module>outbound-service</module>
     </modules>
 
 
