@@ -28,6 +28,7 @@
         <module>api-gateway</module>
         <module>master-service</module>
         <module>inbound-service</module>
+        <module>inventory-service</module>
     </modules>
 
 
